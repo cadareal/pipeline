@@ -1,6 +1,6 @@
 {
- "versao_spec": "0.9.1",
- "gerado_em": "2026-11-10T15:18:14+00:00",
+ "versao_spec": "0.10.0",
+ "gerado_em": "2026-11-11T03:24:13+00:00",
  "exercicio": 2026,
  "periodo": 4,
  "estado": {
@@ -112,15 +112,15 @@
     "liquidado": 8000000000.0
    },
    {
-    "acao": "0031",
-    "nome": "Financiamento aos Setores Produtivos da Região Nordeste (Lei nº 7.827, de 27 de setembro de 1989)",
+    "acao": "0030",
+    "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste (Lei nº 7.827, de 27 de setembro de 1989)",
     "gnd": "5",
     "gnd_nome": "Inversões Financeiras",
     "liquidado": 7220584023.0
    },
    {
-    "acao": "0030",
-    "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste (Lei nº 7.827, de 27 de setembro de 1989)",
+    "acao": "0031",
+    "nome": "Financiamento aos Setores Produtivos da Região Nordeste (Lei nº 7.827, de 27 de setembro de 1989)",
     "gnd": "5",
     "gnd_nome": "Inversões Financeiras",
     "liquidado": 7220584023.0

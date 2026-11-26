@@ -1,6 +1,6 @@
 {
- "versao_spec": "0.9.1",
- "gerado_em": "2026-11-10T15:18:04+00:00",
+ "versao_spec": "0.10.0",
+ "gerado_em": "2026-11-11T03:24:10+00:00",
  "exercicio": 2025,
  "periodo": 6,
  "estado": {
@@ -512,15 +512,15 @@
     "liquidado": 9146210036.0
    },
    {
-    "acao": "0030",
-    "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste",
+    "acao": "0031",
+    "nome": "Financiamento aos Setores Produtivos da Região Nordeste",
     "funcao": "28",
     "subfuncao": "846",
     "liquidado": 8297342982.0
    },
    {
-    "acao": "0031",
-    "nome": "Financiamento aos Setores Produtivos da Região Nordeste",
+    "acao": "0030",
+    "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste",
     "funcao": "28",
     "subfuncao": "846",
     "liquidado": 8297342982.0
@@ -3224,6 +3224,16 @@
        }
       ],
       "valor": 1454193519.97,
+      "acoes_saida": {
+       "total_siop": 1628206766.0,
+       "saiu": 174013246.0,
+       "fracao": 0.10687416956723296,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "20TP",
@@ -3482,55 +3492,16 @@
        }
       ],
       "valor": 36716883304.630005,
-      "acoes": [
-       {
-        "cod": "214H",
-        "nome": "Inativos Militares da União",
-        "valor": 34389716445.0
-       },
-       {
-        "cod": "2867",
-        "nome": "Ativos Militares da União",
-        "valor": 32882862591.0
-       },
-       {
-        "cod": "20TP",
-        "nome": "Ativos Civis da União",
-        "valor": 1963178950.0
-       },
-       {
-        "cod": "2000",
-        "nome": "Administração da Unidade",
-        "valor": 862039842.0
-       },
-       {
-        "cod": "21EP",
-        "nome": "Retribuição no Exterior",
-        "valor": 616425688.0
-       },
-       {
-        "cod": "216H",
-        "nome": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
-        "valor": 201627267.0
-       },
-       {
-        "cod": "21GZ",
-        "nome": "Organização e Realização da 30ª Conferência das Nações Unidas sobre Mudanças Climáticas - COP 30",
-        "valor": 36326552.0
-       },
-       {
-        "cod": "2872",
-        "nome": "Mobilização para o Serviço Militar Obrigatório",
-        "valor": 6622598.0
-       },
-       {
-        "cod": "219Z",
-        "nome": "Conservação e Recuperação de Ativos de Infraestrutura da União",
-        "valor": 4499405.0
-       }
-      ],
-      "acoes_demais": null,
-      "acoes_total_siop": 70963299338.0
+      "acoes_bloqueadas": {
+       "total_siop": 70963299338.0,
+       "saiu": 34246416034.0,
+       "fracao": 0.4825933454824789,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      }
      },
      {
       "id": "05-demais",
@@ -4432,6 +4403,16 @@
        }
       ],
       "valor": 459460942316.68,
+      "acoes_saida": {
+       "total_siop": 469868444671.0,
+       "saiu": 10407502351.0,
+       "fracao": 0.02214982186830463,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "0045",
@@ -4774,6 +4755,16 @@
          }
         ],
         "valor": 113799196103.66998,
+        "acoes_saida": {
+         "total_siop": 144224031865.0,
+         "saiu": 30424835761.0,
+         "fracao": 0.21095538217569024,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "00WU",
@@ -5668,6 +5659,16 @@
          }
         ],
         "valor": 23026098301.48,
+        "acoes_saida": {
+         "total_siop": 23891836126.0,
+         "saiu": 865737825.0,
+         "fracao": 0.036235717524358516,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -6326,6 +6327,16 @@
          }
         ],
         "valor": 4853736133.56,
+        "acoes_saida": {
+         "total_siop": 4853740213.0,
+         "saiu": 4080.0,
+         "fracao": 8.405888698106142e-07,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -6964,6 +6975,16 @@
          }
         ],
         "valor": 2397048926.64,
+        "acoes_saida": {
+         "total_siop": 2397100184.0,
+         "saiu": 51256.0,
+         "fracao": 2.1382502217521e-05,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -8021,15 +8042,16 @@
          }
         ],
         "valor": 958670361.7799988,
-        "acoes": [
-         {
-          "cod": "0181",
-          "nome": "Aposentadorias e Pensões Civis da União",
-          "valor": 104498222093.0
-         }
-        ],
-        "acoes_demais": null,
-        "acoes_total_siop": 104498222093.0
+        "acoes_bloqueadas": {
+         "total_siop": 104498222093.0,
+         "saiu": 103539551731.0,
+         "fracao": 0.9908259648556813,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        }
        },
        {
         "id": "09-122",
@@ -8086,21 +8108,6 @@
         "valor": 677432776.17,
         "acoes": [
          {
-          "cod": "00SJ",
-          "nome": "Benefícios Previdenciários",
-          "valor": 980824966469.0
-         },
-         {
-          "cod": "009W",
-          "nome": "Compensação Previdenciária",
-          "valor": 6458979325.0
-         },
-         {
-          "cod": "00XK",
-          "nome": "Ressarcimento aos Beneficiários do Regime Geral de Previdência Social por Descontos Indevidos",
-          "valor": 2834611941.0
-         },
-         {
           "cod": "212B",
           "nome": "Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes",
           "valor": 320916886.0
@@ -8121,16 +8128,6 @@
           "valor": 86330376.0
          },
          {
-          "cod": "2591",
-          "nome": "Reconhecimento de Direitos de Benefícios Previdenciários",
-          "valor": 53924157.0
-         },
-         {
-          "cod": "2585",
-          "nome": "Serviço de Reabilitação Profissional",
-          "valor": 9471271.0
-         },
-         {
           "cod": "2562",
           "nome": "Auditoria Interna, Processos Correicionais e Tomada de Contas Especial",
           "valor": 3266836.0
@@ -8141,23 +8138,13 @@
           "valor": 2091011.0
          },
          {
-          "cod": "212S",
-          "nome": "Desenvolvimento, Sustentabilidade e Fomento dos Regimes de Previdência",
-          "valor": 1864011.0
-         },
-         {
-          "cod": "2015",
-          "nome": "Funcionamento do Conselho de Recursos da Previdência Social e Apoio Logístico aos Órgãos Colegiados da Previdência Social",
-          "valor": 793838.0
-         },
-         {
           "cod": "20GN",
           "nome": "Educação Previdenciária e Financeira",
           "valor": 334726.0
          }
         ],
         "acoes_demais": null,
-        "acoes_total_siop": 990862043789.0
+        "acoes_total_siop": 677432777.0
        }
       ]
      },
@@ -9281,11 +9268,6 @@
           "valor": 29007909.0
          },
          {
-          "cod": "00VD",
-          "nome": "Apoio ao Desenvolvimento e Implementação de Ações Estratégicas do Programa Periferia Viva",
-          "valor": 18643219.0
-         },
-         {
           "cod": "8874",
           "nome": "Apoio ao Planejamento e à Gestão Urbana Municipal e Interfederativa",
           "valor": 2461457.0
@@ -9307,7 +9289,7 @@
          }
         ],
         "acoes_demais": null,
-        "acoes_total_siop": 342633895.0
+        "acoes_total_siop": 323990676.0
        },
        {
         "id": "15-451",
@@ -9516,18 +9498,13 @@
           "valor": 268939.0
          },
          {
-          "cod": "00VF",
-          "nome": "Apoio à Implementação e Modernização de Espaços e Equipamentos Culturais",
-          "valor": 92675.0
-         },
-         {
           "cod": "09HB",
           "nome": "Contribuição da União, de suas Autarquias e Fundações para o Custeio do Regime de Previdência dos Servidores Públicos Federais",
           "valor": 18813.0
          }
         ],
         "acoes_demais": null,
-        "acoes_total_siop": 75058040.0
+        "acoes_total_siop": 74965365.0
        },
        {
         "id": "13-391",
@@ -10804,15 +10781,15 @@
      "liquidado": 9146210036.0
     },
     {
-     "acao": "0030",
-     "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste",
+     "acao": "0031",
+     "nome": "Financiamento aos Setores Produtivos da Região Nordeste",
      "funcao": "28",
      "subfuncao": "846",
      "liquidado": 8297342982.0
     },
     {
-     "acao": "0031",
-     "nome": "Financiamento aos Setores Produtivos da Região Nordeste",
+     "acao": "0030",
+     "nome": "Financiamento aos Setores Produtivos do Semiárido da Região Nordeste",
      "funcao": "28",
      "subfuncao": "846",
      "liquidado": 8297342982.0
@@ -14879,47 +14856,8 @@
       }
      },
      {
-      "cod": "3289",
-      "nome": "Transferência para as Secretarias de Esporte, ou Órgãos Equivalentes, dos Estados e do Distrito Federal",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3114",
-      "nome": "Pesquisa, Desenvolvimento e Tecnologia de Interesse do Desenvolvimento Regional",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3044",
-      "nome": "Recursos do FISTEL destinados ao FUST",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "9209",
-      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Nordeste",
+      "cod": "9202",
+      "nome": "Transferência Constitucional do Fundo de Participação dos Estados e do Distrito Federal",
       "origem": "outros",
       "valor": 0.0,
       "por_destino": {
@@ -14931,8 +14869,8 @@
       }
      },
      {
-      "cod": "1078",
-      "nome": "Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo",
+      "cod": "1287",
+      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -14944,8 +14882,8 @@
       }
      },
      {
-      "cod": "1012",
-      "nome": "Manutenção e Desenvolvimento do Ensino",
+      "cod": "1134",
+      "nome": "Recursos Próprios destinados à Educação Básica, vedado o Pagamento de Despesas com Pessoal",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -14957,21 +14895,8 @@
       }
      },
      {
-      "cod": "9054",
-      "nome": "Benefícios do Regime Geral de Previdência Social",
-      "origem": "outros",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3126",
-      "nome": "Assistência Social e à Saúde do Bombeiro Militar do Distrito Federal e de Seus Dependentes",
+      "cod": "3109",
+      "nome": "CT-Hidro e Financiamentos Reembolsáveis, Subvenções Econômicas, Despesas Administrativas/Operacionais e Ações Transversais",
       "origem": "anteriores",
       "valor": 0.0,
       "por_destino": {
@@ -14983,8 +14908,34 @@
       }
      },
      {
-      "cod": "1017",
-      "nome": "Montepio Civil",
+      "cod": "9208",
+      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Centro-Oeste",
+      "origem": "outros",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1007",
+      "nome": "Prevenção de Acidentes de Trânsito",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1028",
+      "nome": "Financiamento de Estudos e Serviços de Geologia e Geofísica Aplicados à Prospecção de Combustíveis Fósseis",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -15074,6 +15025,188 @@
       }
      },
      {
+      "cod": "3287",
+      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1012",
+      "nome": "Manutenção e Desenvolvimento do Ensino",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3064",
+      "nome": "Desenvolvimento e Fomento do Setor de Aviação Civil e da Infraestrutura Aeronáutica Civil",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3111",
+      "nome": "Inovar-Auto e Financiamentos Reembolsáveis, Subvenções Econômicas e Despesas Administrativas/Operacionais",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "9207",
+      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Norte",
+      "origem": "outros",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "9210",
+      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Nordeste - Semiárido",
+      "origem": "outros",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1026",
+      "nome": "Desenvolvimento Rural no Campo do Cooperativismo e do Associativismo, Eletrificação Rural, Extensão Rural e Fiscalização das Sociedades Cooperativas",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1135",
+      "nome": "Recursos do FISTEL destinados ao FSA",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1094",
+      "nome": "Combate à Fome",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3289",
+      "nome": "Transferência para as Secretarias de Esporte, ou Órgãos Equivalentes, dos Estados e do Distrito Federal",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3114",
+      "nome": "Pesquisa, Desenvolvimento e Tecnologia de Interesse do Desenvolvimento Regional",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3044",
+      "nome": "Recursos do FISTEL destinados ao FUST",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "9209",
+      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Nordeste",
+      "origem": "outros",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1078",
+      "nome": "Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
       "cod": "3042",
       "nome": "Capitalização do Fundo Social",
       "origem": "anteriores",
@@ -15126,9 +15259,9 @@
       }
      },
      {
-      "cod": "1076",
-      "nome": "Recursos de Petróleo sem Destinação Definida em Decorrência da Suspensão Imposta pela Liminar do STF",
-      "origem": "corrente",
+      "cod": "9054",
+      "nome": "Benefícios do Regime Geral de Previdência Social",
+      "origem": "outros",
       "valor": 0.0,
       "por_destino": {
        "rolagem": 0.0,
@@ -15139,8 +15272,21 @@
       }
      },
      {
-      "cod": "1048",
-      "nome": "Recursos Próprios da UO para Aplicação Exclusiva em Despesas de Capital na Seguridade Social",
+      "cod": "3126",
+      "nome": "Assistência Social e à Saúde do Bombeiro Militar do Distrito Federal e de Seus Dependentes",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1017",
+      "nome": "Montepio Civil",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -15282,73 +15428,8 @@
       }
      },
      {
-      "cod": "3287",
-      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3064",
-      "nome": "Desenvolvimento e Fomento do Setor de Aviação Civil e da Infraestrutura Aeronáutica Civil",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3111",
-      "nome": "Inovar-Auto e Financiamentos Reembolsáveis, Subvenções Econômicas e Despesas Administrativas/Operacionais",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "9207",
-      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Norte",
-      "origem": "outros",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "9210",
-      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Nordeste - Semiárido",
-      "origem": "outros",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1026",
-      "nome": "Desenvolvimento Rural no Campo do Cooperativismo e do Associativismo, Eletrificação Rural, Extensão Rural e Fiscalização das Sociedades Cooperativas",
+      "cod": "1076",
+      "nome": "Recursos de Petróleo sem Destinação Definida em Decorrência da Suspensão Imposta pela Liminar do STF",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -15360,112 +15441,8 @@
       }
      },
      {
-      "cod": "1135",
-      "nome": "Recursos do FISTEL destinados ao FSA",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1094",
-      "nome": "Combate à Fome",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "9202",
-      "nome": "Transferência Constitucional do Fundo de Participação dos Estados e do Distrito Federal",
-      "origem": "outros",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1287",
-      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1134",
-      "nome": "Recursos Próprios destinados à Educação Básica, vedado o Pagamento de Despesas com Pessoal",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3109",
-      "nome": "CT-Hidro e Financiamentos Reembolsáveis, Subvenções Econômicas, Despesas Administrativas/Operacionais e Ações Transversais",
-      "origem": "anteriores",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "9208",
-      "nome": "Transferência Constitucional para Aplicação em Programas de Financiamento ao Setor Produtivo da Região Centro-Oeste",
-      "origem": "outros",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1007",
-      "nome": "Prevenção de Acidentes de Trânsito",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1028",
-      "nome": "Financiamento de Estudos e Serviços de Geologia e Geofísica Aplicados à Prospecção de Combustíveis Fósseis",
+      "cod": "1048",
+      "nome": "Recursos Próprios da UO para Aplicação Exclusiva em Despesas de Capital na Seguridade Social",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {

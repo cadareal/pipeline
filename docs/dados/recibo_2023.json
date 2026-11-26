@@ -1,6 +1,6 @@
 {
- "versao_spec": "0.9.1",
- "gerado_em": "2026-11-10T15:17:16+00:00",
+ "versao_spec": "0.10.0",
+ "gerado_em": "2026-11-11T03:23:59+00:00",
  "exercicio": 2023,
  "periodo": 6,
  "estado": {
@@ -91,15 +91,15 @@
     "liquidado": 6403343744.0
    },
    {
-    "acao": "0534",
-    "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
+    "acao": "0029",
+    "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
     "gnd": "5",
     "gnd_nome": "Inversões Financeiras",
     "liquidado": 4268895829.0
    },
    {
-    "acao": "0029",
-    "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
+    "acao": "0534",
+    "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
     "gnd": "5",
     "gnd_nome": "Inversões Financeiras",
     "liquidado": 4268895829.0
@@ -493,15 +493,15 @@
     "liquidado": 4979080025.0
    },
    {
-    "acao": "0029",
-    "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
+    "acao": "0534",
+    "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
     "funcao": "28",
     "subfuncao": "846",
     "liquidado": 4268895829.0
    },
    {
-    "acao": "0534",
-    "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
+    "acao": "0029",
+    "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
     "funcao": "28",
     "subfuncao": "846",
     "liquidado": 4268895829.0
@@ -2423,6 +2423,16 @@
        }
       ],
       "valor": 55312832539.76,
+      "acoes_saida": {
+       "total_siop": 55312859188.0,
+       "saiu": 26650.0,
+       "fracao": 4.818047808633559e-07,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "00SB",
@@ -2627,6 +2637,16 @@
        }
       ],
       "valor": 14420840088.4,
+      "acoes_saida": {
+       "total_siop": 14420872432.0,
+       "saiu": 32343.0,
+       "fracao": 2.2427907987196873e-06,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "20TP",
@@ -3050,6 +3070,16 @@
        }
       ],
       "valor": 2263409309.27,
+      "acoes_saida": {
+       "total_siop": 2326271592.0,
+       "saiu": 62862284.0,
+       "fracao": 0.027022762181416003,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "20TP",
@@ -3317,45 +3347,16 @@
        }
       ],
       "valor": 35440961053.48,
-      "acoes": [
-       {
-        "cod": "2867",
-        "nome": "Ativos Militares das Forças Armadas",
-        "valor": 32234586410.0
-       },
-       {
-        "cod": "214H",
-        "nome": "Inativos Militares das Forças Armadas",
-        "valor": 31134790485.0
-       },
-       {
-        "cod": "20TP",
-        "nome": "Ativos Civis da União",
-        "valor": 1880018551.0
-       },
-       {
-        "cod": "2000",
-        "nome": "Administração da Unidade",
-        "valor": 944874196.0
-       },
-       {
-        "cod": "216H",
-        "nome": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
-        "valor": 125820141.0
-       },
-       {
-        "cod": "20X6",
-        "nome": "Adequação e Manutenção de Unidades Militares para a Soberania e Integridade Nacional na Região do Calha Norte",
-        "valor": 18769114.0
-       },
-       {
-        "cod": "2872",
-        "nome": "Mobilização para o Serviço Militar Obrigatório",
-        "valor": 6671806.0
-       }
-      ],
-      "acoes_demais": null,
-      "acoes_total_siop": 66345530703.0
+      "acoes_bloqueadas": {
+       "total_siop": 66345530703.0,
+       "saiu": 30904569649.0,
+       "fracao": 0.46581238135461267,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      }
      },
      {
       "id": "05-demais",
@@ -4222,6 +4223,16 @@
        }
       ],
       "valor": 388958227287.43,
+      "acoes_saida": {
+       "total_siop": 396129620698.0,
+       "saiu": 7171393411.0,
+       "fracao": 0.018103653542402735,
+       "para": [
+        "Aposentados e pensionistas do setor público"
+       ],
+       "limite": 0.25,
+       "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+      },
       "acoes": [
        {
         "cod": "0045",
@@ -4543,6 +4554,16 @@
          }
         ],
         "valor": 170575785124.23,
+        "acoes_saida": {
+         "total_siop": 172575714832.0,
+         "saiu": 1999929704.0,
+         "fracao": 0.011588708793394848,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "0005",
@@ -5087,165 +5108,9 @@
         "valor_rreo": -3.61,
         "ajustes": [],
         "valor": -3.61,
-        "acoes": [
-         {
-          "cod": "0045",
-          "nome": "Transferência ao Fundo de Participação dos Municípios - FPM (CF, art.159)",
-          "valor": 146849235300.0
-         },
-         {
-          "cod": "0044",
-          "nome": "Transferência ao Fundo de Participação dos Estados e do Distrito Federal - FPE (CF, art.159)",
-          "valor": 124294541185.0
-         },
-         {
-          "cod": "0C33",
-          "nome": "Transferência ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB",
-          "valor": 65253698507.0
-         },
-         {
-          "cod": "0A53",
-          "nome": "Transferências das Participações pela Produção de Petróleo e Gás Natural (Lei nº 9.478, de 1997)",
-          "valor": 50770854407.0
-         },
-         {
-          "cod": "0369",
-          "nome": "Transferência das Quotas Estadual e Municipal do Salário-Educação",
-          "valor": 15884477732.0
-         },
-         {
-          "cod": "00VP",
-          "nome": "Transferência Temporária aos Estados e ao Distrito Federal a Título de Compensação pelos Efeitos da Lei Complementar nº 194, de 2022",
-          "valor": 9526082621.0
-         },
-         {
-          "cod": "009T",
-          "nome": "Serviços Públicos de Saúde do Distrito Federal",
-          "valor": 7898762048.0
-         },
-         {
-          "cod": "00AF",
-          "nome": "Integralização de Cotas ao Fundo de Arrendamento Residencial - FAR",
-          "valor": 7649902585.0
-         },
-         {
-          "cod": "0EC2",
-          "nome": "Transferências Especiais",
-          "valor": 7078911815.0
-         },
-         {
-          "cod": "0312",
-          "nome": "Serviços Públicos de Educação do Distrito Federal",
-          "valor": 5404082473.0
-         },
-         {
-          "cod": "0547",
-          "nome": "Transferências de Cotas-Partes da Compensação Financeira pela Exploração de Recursos Minerais (Lei nº 8.001, de 1990 - Art.2º)",
-          "valor": 4784045079.0
-         },
-         {
-          "cod": "0046",
-          "nome": "Transferência da cota-parte dos Estados e DF exportadores na arrecadação do IPI (CF, Art. 159)",
-          "valor": 4457036450.0
-         },
-         {
-          "cod": "00W0",
-          "nome": "Transferência Temporária ao Fundo de Participação dos Municípios (FPM), nos termos da Lei Complementar nº 201, de 24 de outubro de 2023",
-          "valor": 4171170608.0
-         },
-         {
-          "cod": "00SE",
-          "nome": "Transferência Temporária a Estados, Distrito Federal e Municípios nos termos da Lei Complementar nº 176/2020",
-          "valor": 3986916728.0
-         },
-         {
-          "cod": "00NR",
-          "nome": "Manutenção das Polícias Civil e Militar e do Corpo de Bombeiros do Distrito Federal",
-          "valor": 3428150482.0
-         },
-         {
-          "cod": "00NS",
-          "nome": "Inativos da Polícia Militar e do Corpo de Bombeiros do Distrito Federal",
-          "valor": 2267185293.0
-         },
-         {
-          "cod": "00UV",
-          "nome": "Implementação da Política Nacional Aldir Blanc de Fomento à Cultura",
-          "valor": 2257303334.0
-         },
-         {
-          "cod": "006M",
-          "nome": "Transferência do imposto territorial rural - ITR",
-          "valor": 2187542932.0
-         },
-         {
-          "cod": "00VZ",
-          "nome": "Transferência Temporária ao Fundo de Participação dos Estados e do Distrito Federal (FPE), nos termos da Lei Complementar nº 201, de 24 de outubro de 2023",
-          "valor": 2003711518.0
-         },
-         {
-          "cod": "00NY",
-          "nome": "Transferência de Recursos para a Conta de Desenvolvimento Energético (Lei nº 10.438, de 26 de abril de 2002)",
-          "valor": 1881805959.0
-         },
-         {
-          "cod": "0546",
-          "nome": "Transferências de Cotas-Partes da Compensação Financeira pela Utilização de Recursos Hídricos para fins de Geração de Energia Elétrica (Lei nº 8.001, de 1990 - Art.1º)",
-          "valor": 1773140496.0
-         },
-         {
-          "cod": "0223",
-          "nome": "Transferência de Cotas-Partes da Compensação Financeira - Tratado de ITAIPU (Lei nº 8.001, de 1990 - Art.1º)",
-          "valor": 1078576448.0
-         },
-         {
-          "cod": "00CY",
-          "nome": "Transferências ao Fundo de Desenvolvimento Social – FDS (Lei nº 14.118, de 2021)",
-          "valor": 780840519.0
-         },
-         {
-          "cod": "00RS",
-          "nome": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos do FCDF",
-          "valor": 674310207.0
-         },
-         {
-          "cod": "00FM",
-          "nome": "Assistência Médica e Odontológica às Polícias Civil e Militar e ao Corpo de Bombeiros do Distrito Federal",
-          "valor": 499162945.0
-         },
-         {
-          "cod": "00NT",
-          "nome": "Outros Benefícios das Polícias Civil e Militar e do Corpo de Bombeiros do Distrito Federal",
-          "valor": 230855166.0
-         },
-         {
-          "cod": "0999",
-          "nome": "Transferência de repartição da Contribuição de Intervenção no Domínio Econômico - CIDE Combustíveis",
-          "valor": 134764976.0
-         },
-         {
-          "cod": "00H6",
-          "nome": "Transferência do imposto sobre operações financeiras Incidentes sobre o ouro - IOF Ouro",
-          "valor": 41374142.0
-         },
-         {
-          "cod": "00NJ",
-          "nome": "Doação à Agência Internacional de Compra de Medicamentos para Países em Desenvolvimento - UNITAID",
-          "valor": 11845171.0
-         },
-         {
-          "cod": "00NK",
-          "nome": "Doação à Aliança Global para Vacinas e Imunização - GAVI",
-          "valor": 4869500.0
-         },
-         {
-          "cod": "0C03",
-          "nome": "Transferência de Recursos Decorrentes de Concessões Florestais (Lei nº 11.284, de 2006 - Art. 39)",
-          "valor": 2640311.0
-         }
-        ],
+        "acoes": [],
         "acoes_demais": null,
-        "acoes_total_siop": 477267796937.0
+        "acoes_total_siop": 0
        },
        {
         "id": "lei_vs_tesouro",
@@ -5541,6 +5406,16 @@
          }
         ],
         "valor": 19072188298.67,
+        "acoes_saida": {
+         "total_siop": 20409635205.0,
+         "saiu": 1337446905.0,
+         "fracao": 0.0655301719783972,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -6810,6 +6685,16 @@
          }
         ],
         "valor": 1900247051.28,
+        "acoes_saida": {
+         "total_siop": 1900423445.0,
+         "saiu": 176394.0,
+         "fracao": 9.281826135332697e-05,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -7843,25 +7728,16 @@
          }
         ],
         "valor": 1446106664.0800018,
-        "acoes": [
-         {
-          "cod": "0181",
-          "nome": "Aposentadorias e Pensões Civis da União",
-          "valor": 93612485822.0
-         },
-         {
-          "cod": "0179",
-          "nome": "Pensões Militares das Forças Armadas",
-          "valor": 25642494226.0
-         },
-         {
-          "cod": "00QD",
-          "nome": "Pensões Militares dos Ex-Territórios e do Antigo Estado da Guanabara",
-          "valor": 976940658.0
-         }
-        ],
-        "acoes_demais": null,
-        "acoes_total_siop": 120231920706.0
+        "acoes_bloqueadas": {
+         "total_siop": 120231920706.0,
+         "saiu": 118785814042.0,
+         "fracao": 0.9879723566295167,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        }
        },
        {
         "id": "09-122",
@@ -7908,31 +7784,6 @@
         "valor": 2687486493.51,
         "acoes": [
          {
-          "cod": "00SJ",
-          "nome": "Benefícios Previdenciários",
-          "valor": 839092462987.0
-         },
-         {
-          "cod": "009W",
-          "nome": "Compensação Previdenciária",
-          "valor": 7083536760.0
-         },
-         {
-          "cod": "00QN",
-          "nome": "Inativos e Pensionistas da Polícia Civil do Distrito Federal",
-          "valor": 1170509845.0
-         },
-         {
-          "cod": "2593",
-          "nome": "Funcionamento das Unidades Descentralizadas da Previdência Social",
-          "valor": 1092709484.0
-         },
-         {
-          "cod": "00Q2",
-          "nome": "Pensionistas da Polícia Militar e do Corpo de Bombeiros do Distrito Federal",
-          "valor": 579112098.0
-         },
-         {
           "cod": "2292",
           "nome": "Serviço de Processamento de Dados de Benefícios Previdenciários",
           "valor": 340720248.0
@@ -7948,11 +7799,6 @@
           "valor": 183787936.0
          },
          {
-          "cod": "4405",
-          "nome": "Teleatendimento Previdenciário",
-          "valor": 164468384.0
-         },
-         {
           "cod": "2004",
           "nome": "Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes",
           "valor": 83581334.0
@@ -7961,21 +7807,6 @@
           "cod": "2294",
           "nome": "Defesa Judicial da Previdência Social Básica",
           "valor": 50367905.0
-         },
-         {
-          "cod": "212S",
-          "nome": "Desenvolvimento, Sustentabilidade e Fomento dos Regimes de Previdência",
-          "valor": 38503729.0
-         },
-         {
-          "cod": "2591",
-          "nome": "Reconhecimento de Direitos de Benefícios Previdenciários",
-          "valor": 21868604.0
-         },
-         {
-          "cod": "2585",
-          "nome": "Serviço de Reabilitação Profissional",
-          "valor": 13708270.0
          },
          {
           "cod": "2562",
@@ -7994,7 +7825,7 @@
          }
         ],
         "acoes_demais": null,
-        "acoes_total_siop": 850194744712.0
+        "acoes_total_siop": 937864551.0
        },
        {
         "id": "09-274",
@@ -8011,15 +7842,16 @@
          }
         ],
         "valor": 197459.6700000018,
-        "acoes": [
-         {
-          "cod": "0397",
-          "nome": "Aposentadorias e Pensões do Extinto Instituto de Previdência dos Congressistas - IPC",
-          "valor": 131284737.0
-         }
-        ],
-        "acoes_demais": null,
-        "acoes_total_siop": 131284737.0
+        "acoes_bloqueadas": {
+         "total_siop": 131284737.0,
+         "saiu": 131087277.0,
+         "fracao": 0.9984959409257148,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        }
        }
       ]
      },
@@ -9044,6 +8876,16 @@
          }
         ],
         "valor": 679460425.15,
+        "acoes_saida": {
+         "total_siop": 680861025.0,
+         "saiu": 1400600.0,
+         "fracao": 0.002057101153645856,
+         "para": [
+          "Aposentados e pensionistas do setor público"
+         ],
+         "limite": 0.25,
+         "motivo": "parte desta subfunção saiu para uma linha medida por elemento de despesa, e a lista de ações do SIOP não traz o elemento"
+        },
         "acoes": [
          {
           "cod": "20TP",
@@ -10325,15 +10167,15 @@
      "liquidado": 4979080025.0
     },
     {
-     "acao": "0029",
-     "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
+     "acao": "0534",
+     "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
      "funcao": "28",
      "subfuncao": "846",
      "liquidado": 4268895829.0
     },
     {
-     "acao": "0534",
-     "nome": "Financiamento aos Setores Produtivos da Região Norte (FNO)",
+     "acao": "0029",
+     "nome": "Financiamento aos Setores Produtivos da Região Centro-Oeste",
      "funcao": "28",
      "subfuncao": "846",
      "liquidado": 4268895829.0
@@ -13846,58 +13688,6 @@
       }
      },
      {
-      "cod": "1286",
-      "nome": "Transferências de Parcela das Taxas de Ocupação aos Municípios e ao DF",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1136",
-      "nome": "CT-Transporte e Financiamentos Reembolsáveis, Subvenções Econômicas, Despesas Administrativas/Operacionais e Ações Transversais",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1113",
-      "nome": "Pesquisas, Estudos e Projetos de Tratamento, Beneficiamento e Industrialização de Bens Minerais no Centro de Tecnologia Mineral - CETEM",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1036",
-      "nome": "Fundação CPQd (FONTE EXCLUÍDA)",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
       "cod": "1058",
       "nome": "Segurança Nuclear, incluindo Controle e Fiscalização, P&D, Apoio Técnico Operacional, Materiais Didáticos e Pedagógicos",
       "origem": "corrente",
@@ -13911,8 +13701,8 @@
       }
      },
      {
-      "cod": "1074",
-      "nome": "Encargos de Responsabilidade do Fundo Contingente da Extinta Rede Ferroviária Federal S.A",
+      "cod": "1092",
+      "nome": "Proteção Ambiental em Regiões Impactadas pela Mineração",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -13924,9 +13714,9 @@
       }
      },
      {
-      "cod": "3042",
-      "nome": "Capitalização do Fundo Social",
-      "origem": "anteriores",
+      "cod": "1062",
+      "nome": "Cobertura de Déficits nas Operações da PGPM",
+      "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
        "rolagem": 0.0,
@@ -13937,8 +13727,8 @@
       }
      },
      {
-      "cod": "1092",
-      "nome": "Proteção Ambiental em Regiões Impactadas pela Mineração",
+      "cod": "1078",
+      "nome": "Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo",
       "origem": "corrente",
       "valor": 0.0,
       "por_destino": {
@@ -14018,6 +13808,136 @@
       "cod": "1039",
       "nome": "Fiscalização e Supervisão das Atividades das Entidades Fechadas de Previdência Complementar",
       "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1286",
+      "nome": "Transferências de Parcela das Taxas de Ocupação aos Municípios e ao DF",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1136",
+      "nome": "CT-Transporte e Financiamentos Reembolsáveis, Subvenções Econômicas, Despesas Administrativas/Operacionais e Ações Transversais",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1113",
+      "nome": "Pesquisas, Estudos e Projetos de Tratamento, Beneficiamento e Industrialização de Bens Minerais no Centro de Tecnologia Mineral - CETEM",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1036",
+      "nome": "Fundação CPQd (FONTE EXCLUÍDA)",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1074",
+      "nome": "Encargos de Responsabilidade do Fundo Contingente da Extinta Rede Ferroviária Federal S.A",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3042",
+      "nome": "Capitalização do Fundo Social",
+      "origem": "anteriores",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1287",
+      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1134",
+      "nome": "Recursos Próprios destinados à Educação Básica, vedado o Pagamento de Despesas com Pessoal",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "1028",
+      "nome": "Financiamento de Estudos e Serviços de Geologia e Geofísica Aplicados à Prospecção de Combustíveis Fósseis",
+      "origem": "corrente",
+      "valor": 0.0,
+      "por_destino": {
+       "rolagem": 0.0,
+       "principal": 0.0,
+       "juros": 0.0,
+       "primaria": 0.0,
+       "inversoes": 0.0
+      }
+     },
+     {
+      "cod": "3005",
+      "nome": "Assistência Médico-Hospitalar dos Militares das Forças Armadas",
+      "origem": "anteriores",
       "valor": 0.0,
       "por_destino": {
        "rolagem": 0.0,
@@ -14135,84 +14055,6 @@
       "cod": "1017",
       "nome": "Montepio Civil",
       "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1062",
-      "nome": "Cobertura de Déficits nas Operações da PGPM",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1078",
-      "nome": "Recursos Destinados, Preferencialmente, ao Desenvolvimento de Atividades de Gestão Ambiental Relacionadas à Cadeia Produtiva do Petróleo",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1287",
-      "nome": "Transferências, aos Municípios e ao Distrito Federal, de Parcela da Alienação de Imóveis para Aplicação Exclusiva em Despesas de Capital",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1134",
-      "nome": "Recursos Próprios destinados à Educação Básica, vedado o Pagamento de Despesas com Pessoal",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "1028",
-      "nome": "Financiamento de Estudos e Serviços de Geologia e Geofísica Aplicados à Prospecção de Combustíveis Fósseis",
-      "origem": "corrente",
-      "valor": 0.0,
-      "por_destino": {
-       "rolagem": 0.0,
-       "principal": 0.0,
-       "juros": 0.0,
-       "primaria": 0.0,
-       "inversoes": 0.0
-      }
-     },
-     {
-      "cod": "3005",
-      "nome": "Assistência Médico-Hospitalar dos Militares das Forças Armadas",
-      "origem": "anteriores",
       "valor": 0.0,
       "por_destino": {
        "rolagem": 0.0,

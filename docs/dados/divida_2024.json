@@ -1,7 +1,7 @@
 {
  "produto": "divida",
  "versao_spec": "0.10.0",
- "gerado_em": "2026-11-10T17:17:41+00:00",
+ "gerado_em": "2026-11-11T03:24:23+00:00",
  "exercicio": 2024,
  "mes_referencia": 12,
  "fechado": true,
@@ -5991,18 +5991,8 @@
     "periodo": "2032",
     "periodo_nome": "2032",
     "externa": false,
-    "valor": 47914899.169999994,
-    "titulos": 11
-   },
-   {
-    "indexador": "cambio",
-    "familia": "ntn-i",
-    "faixa": "mais_de_5_anos",
-    "periodo": "2032",
-    "periodo_nome": "2032",
-    "externa": false,
-    "valor": 4116286.86,
-    "titulos": 1
+    "valor": 52031186.029999994,
+    "titulos": 12
    },
    {
     "indexador": "demais",
@@ -7249,7 +7239,7 @@
   "estoque_fim": 7316072715245.719,
   "variacao": 795744047831.6582,
   "fecha": true,
-  "nota": "Como o Tesouro abre a variação da DPF em poder do público (Anexo 2.9): estoque no fim do ano anterior, mais o que vendeu (emissões), menos o que pagou (resgates: principal e juros pagos em dinheiro), mais os juros que a dívida gerou sem passar pelo caixa (apropriados), mais as operações do mercado com o Banco Central. A conta tem que fechar com o estoque do fim do período (conferência crítica dpf_fatores_identidade)."
+  "nota": "Como o Tesouro abre a variação da DPF em poder do público (Anexo 2.9): estoque no fim do ano anterior, mais o que vendeu (emissões), menos o que pagou (resgates: principal e juros pagos em dinheiro), mais os juros que a dívida gerou no ano, pagos ou não (apropriados: todos entram no saldo; os pagos em dinheiro já estão nos resgates), mais as operações do mercado com o Banco Central. A conta tem que fechar com o estoque do fim do período (conferência crítica dpf_fatores_identidade)."
  },
  "estoque_mensal": [
   {
