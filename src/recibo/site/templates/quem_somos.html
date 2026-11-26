@@ -23,7 +23,7 @@
   </div>
 </section>
 {% endif %}{% endset %}
-{% set partes = (site.md_quem_somos|replace('[QUEM FEZ]', site.quem_fez)|md).split('<p>[CONSTITUICAO]</p>') %}
+{% set partes = (site.md_quem_somos|md).split('<p>[CONSTITUICAO]</p>') %}
 <div class="abertura-quem">
   {{ bandeira(132, 'bandeira-quem', 'bandeira-quem', site.bandeira.rotulo if site.bandeira else 'Bandeira do Brasil') }}
   {% if site.bandeira and site.bandeira.legenda %}<p>{{ site.bandeira.legenda }}</p>{% endif %}

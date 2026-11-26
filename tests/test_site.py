@@ -252,9 +252,14 @@ def test_site_gera_paginas_consistentes(exports, config_dir, tmp_path):
     csv_txt = (out / "dados" / "recibo_2024.csv").read_text(encoding="utf-8").splitlines()
     assert csv_txt[0].startswith("id,nome,valor_reais") and len(csv_txt) == 11
     # quem somos: bandeira própria (SVG, sem imagem de fora), os três artigos da Constituição como citações no lugar do
-    # marcador, quem fez preenchido; rodapé de toda página com a bandeira e o art. 1º
+    # marcador; a página fala do projeto, não de quem fez (nenhum nome de pessoa, nenhuma história pessoal: o nome fica
+    # no LICENSE e no repositório); rodapé de toda página com a bandeira e o art. 1º
     quem = (out / "quem-somos" / "index.html").read_text(encoding="utf-8")
-    assert "[CONSTITUICAO]" not in quem and "[QUEM FEZ]" not in quem and "Caue Bertolino" in quem
+    assert "[CONSTITUICAO]" not in quem and "[QUEM FEZ]" not in quem and "Bertolino" not in quem
+    for frase in ('A pergunta "para onde foi o meu dinheiro?" tem resposta, e ela é pública', "O juízo sobre o gasto fica com o leitor.", "Ninguém além de quem faz."):
+        assert frase in quem
+    for pessoal in ("idealizador", "conversa entre amigos", "economista, é consultor", "curiosidade pessoal"):
+        assert pessoal not in quem
     for fonte in ("art. 1º, parágrafo único", "art. 70, parágrafo único", "art. 74, § 2º"):
         assert fonte in quem
     assert quem.index("Objetivo e filosofia") < quem.index("O que a Constituição diz") < quem.index("Quem paga")

@@ -9,7 +9,6 @@ url_github: https://github.com/cadareal/pipeline
 url_issues: https://github.com/cadareal/pipeline/issues
 url_issue_nova: https://github.com/cadareal/pipeline/issues/new/choose   # abre a escolha do modelo (número, bug, metodologia)
 email_contato: contato@cadareal.org
-quem_fez: Caue Bertolino
 licenca: MIT
 # Domínio do site no GitHub Pages. Com `dominio`, o gerador escreve docs/CNAME a cada rodada (o `--limpar` apaga a pasta
 # inteira, e sem o CNAME o GitHub Pages esquece o domínio). `url` entra nos links absolutos: canonical, Open Graph (a
