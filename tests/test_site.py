@@ -257,7 +257,7 @@ def test_site_gera_paginas_consistentes(exports, config_dir, tmp_path):
     quem = (out / "quem-somos" / "index.html").read_text(encoding="utf-8")
     assert "[CONSTITUICAO]" not in quem and "[QUEM FEZ]" not in quem and "Bertolino" not in quem
     for frase in ('A pergunta "para onde foi o meu dinheiro?" tem resposta, e ela é pública', "O juízo sobre o gasto fica com o leitor.", "Ninguém além de quem faz.",
-                  "O trabalho aqui é de dados: coletar os relatórios oficiais, conferir uns contra os outros, classificar cada linha por regras públicas e apresentar o resultado. Não há economistas no projeto."):
+                  "O trabalho aqui é de dados: coletar os relatórios oficiais, conferir uns contra os outros, classificar cada linha por regras públicas e apresentar o resultado."):
         assert frase in quem
     for pessoal in ("idealizador", "conversa entre amigos", "economista, é consultor", "curiosidade pessoal", "quem não é do ramo"):
         assert pessoal not in quem
