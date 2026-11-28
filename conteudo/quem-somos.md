@@ -1,6 +1,6 @@
 # Quem somos
 
-O Cada Real é um projeto cívico independente, mantido com recursos próprios. Não tem partido, patrocinador, publicidade nem opinião sobre se o gasto é bom ou ruim.
+O Cada Real é um projeto cívico independente, mantido com recursos próprios. Não tem partido, patrocinador, publicidade nem opinião sobre se o gasto é bom ou ruim. O trabalho aqui é de dados: coletar os relatórios oficiais, conferir uns contra os outros, classificar cada linha por regras públicas e apresentar o resultado. Não há economistas no projeto.
 
 ## Por quê
 
